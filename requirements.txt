@@ -1,0 +1,2 @@
+-r starter/requirements.txt
+Pillow>=10
