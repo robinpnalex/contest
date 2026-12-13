@@ -4,7 +4,7 @@ The fine lines on a feather have almost disappeared. Did someone blur the photo,
 
 Train a CNN from scratch to identify the edits in a 64×64 crop. Each patch gets three predictions, one each for resizing, filtering and JPEG compression.
 
-**[Open the competition on Kaggle](https://www.kaggle.com/competitions/darkroom-catch-the-edit-2027)** · [Data](kaggle/pages/data.md) · [Scoring](kaggle/pages/evaluation.md) · [Rules](kaggle/pages/rules.md)
+**[Open the competition on Kaggle](https://www.kaggle.com/competitions/darkroom-catch-the-edit-2027)** · [Project handover](HANDOVER.md) · [Data](kaggle/pages/data.md) · [Scoring](kaggle/pages/evaluation.md) · [Rules](kaggle/pages/rules.md)
 
 ## Start on Kaggle
 
